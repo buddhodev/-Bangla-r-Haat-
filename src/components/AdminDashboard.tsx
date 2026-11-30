@@ -1338,7 +1338,7 @@ export function AdminDashboard({
             <div className="space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2 className="font-editorial text-xl font-bold text-[#1C1714]">
-                  {lang === 'bn' ? 'উৎসব ও খাদ্য মেলা তালিকা' : 'Festival & Food Fest Schedule'}
+                  {lang === 'bn' ? 'উৎসব ও কবি প্রণাম তালিকা' : 'Festival & Kobi Pronam Schedule'}
                 </h2>
                 <button
                   type="button"

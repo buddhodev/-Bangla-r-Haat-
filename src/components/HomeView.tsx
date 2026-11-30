@@ -67,14 +67,14 @@ const HERITAGE_PILLARS = [
   {
     indexBn: '০৫',
     indexEn: '05',
-    titleBn: 'বাংলার রসনা ও খাদ্য উৎসব',
-    titleEn: 'Bengali Food Festival & Poush Parbon',
+    titleBn: 'কবি প্রণাম ও রসনা যাপন (২৫ বৈশাখ)',
+    titleEn: 'Kobi Pronam & Roshona Japon (25th Boishakh)',
     descBn:
-      'নলেন গুড়ের পাটিসাপটা, দুধ পুলি, কলকাতা বিরিয়ানি, লুচি-আলুর দম, কষা মাংস, ফুচকা ও রসগোল্লায় পুরো ক্যাম্পাসের মিলনমেলা।',
+      'পঁচিশে বৈশাখ কবিগুরুর জন্মজয়ন্তীতে রবীন্দ্রসঙ্গীত, কবিতা আবৃত্তি ও সাংস্কৃতিক সন্ধ্যার পাশাপাশি বাসন্তী পোলাও, কষা মাংস, লুচি-আলুর দম ও মিষ্টিমুখে খাঁটি বাঙালি রসনা যাপন।',
     descEn:
-      'Nolen Gur Patishapta, Dudh Puli, Kolkata Biryani, Kosha Mangsho, Luchi-Aloor Dum, Phuchka, and hot Rosogolla shared with all of IITI.',
-    seasonBn: 'পৌষ পার্বণ',
-    seasonEn: 'Poush · January',
+      'Honoring Rabindranath Tagore on 25th Boishakh with Rabindra Sangeet and recitals alongside an authentic Bengali feast of Basanti Pulao, Kosha Mangsho, Luchi-Aloor Dum, and sweets.',
+    seasonBn: '২৫ বৈশাখ',
+    seasonEn: '25th Boishakh · May',
   },
 ];
 
@@ -115,8 +115,8 @@ export function HomeView({
 
               <p className="text-[16px] leading-[1.75] text-[#4A4038] max-w-[60ch] mb-8">
                 {lang === 'bn'
-                  ? 'বাংলার হাট হলো আইআইটি ইন্দোরের ছাত্রছাত্রী, গবেষক ও অধ্যাপকদের মিলিত বাঙালি সাংস্কৃতিক গোষ্ঠী। শারদীয়া দুর্গোৎসব, লক্ষ্মী পূজা, শ্যামা পূজার ফানুস, সরস্বতী পূজার অঞ্জলি থেকে পৌষ পার্বণের পিঠে-পুলি—ঘর থেকে বহুদূরে আমরা একসাথে গড়ে তুলি বাংলার উষ্ণতা, আড্ডা আর পার্বণের আনন্দ।'
-                  : 'Banglaar Haat brings together students, scholars, and faculty at IIT Indore around the timeless rhythm of Bengal. From Sharadiya Durga Pujo, Kojagori Lakshmi Pujo, midnight Shyama Pujo with sky-lanterns, and Basanti Saraswati Pujo to authentic Bengali food festivals — we build a warm, close-knit campus home.'}
+                  ? 'বাংলার হাট হলো আইআইটি ইন্দোরের ছাত্রছাত্রী, গবেষক ও অধ্যাপকদের মিলিত বাঙালি সাংস্কৃতিক গোষ্ঠী। শারদীয়া দুর্গোৎসব, লক্ষ্মী পূজা, শ্যামা পূজার ফানুস, সরস্বতী পূজার অঞ্জলি থেকে ২৫ বৈশাখের কবি প্রণাম ও রসনা যাপন—ঘর থেকে বহুদূরে আমরা একসাথে গড়ে তুলি বাংলার উষ্ণতা, আড্ডা আর পার্বণের আনন্দ।'
+                  : 'Banglaar Haat brings together students, scholars, and faculty at IIT Indore around the timeless rhythm of Bengal. From Sharadiya Durga Pujo, Kojagori Lakshmi Pujo, midnight Shyama Pujo with sky-lanterns, and Basanti Saraswati Pujo to 25th Boishakh Kobi Pronam & Roshona Japon — we build a warm, close-knit campus home.'}
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export function HomeView({
               {formatLocalizedNumber(events.length, lang)}
             </p>
             <p className="text-xs text-[#5C524A] mt-1">
-              {lang === 'bn' ? 'বার্ষিক প্রধান পূজা ও খাদ্য উৎসব' : 'Annual Pujos & Food Festivals'}
+              {lang === 'bn' ? 'বার্ষিক প্রধান পূজা ও কবি প্রণাম' : 'Annual Pujos & Kobi Pronam'}
             </p>
           </div>
           <div>
@@ -235,8 +235,8 @@ export function HomeView({
           </p>
           <h2 className="font-editorial text-3xl sm:text-4xl font-bold text-[#1C1714]">
             {lang === 'bn'
-              ? 'আমাদের পাঁচটি প্রধান উৎসব ও রসনা-মেলা'
-              : 'Five Signature Festivities & Culinary Gatherings'}
+              ? 'আমাদের পাঁচটি প্রধান উৎসব ও রসনা যাপন'
+              : 'Five Signature Festivities & Kobi Pronam'}
           </h2>
         </div>
 
@@ -274,7 +274,7 @@ export function HomeView({
                 {lang === 'bn' ? 'আসন্ন অনুষ্ঠানসূচি · বঙ্গাব্দ ১৪৩৩' : 'Upcoming Schedule · Season 2026–27'}
               </p>
               <h2 className="font-editorial text-3xl font-bold text-[#1C1714]">
-                {lang === 'bn' ? 'আসন্ন পূজা ও খাদ্য উৎসব' : 'Upcoming Pujos & Food Festivals'}
+                {lang === 'bn' ? 'আসন্ন পূজা, কবি প্রণাম ও রসনা যাপন' : 'Upcoming Pujos & Kobi Pronam'}
               </h2>
             </div>
             <button

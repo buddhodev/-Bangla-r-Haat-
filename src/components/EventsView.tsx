@@ -228,12 +228,12 @@ export function EventsView({
             {lang === 'bn' ? 'উৎসব পঞ্জিকা ও নিবন্ধন · বঙ্গাব্দ ১৪৩৩' : 'Festival Calendar & Registration · 2026–27'}
           </p>
           <h1 className="font-editorial text-3xl sm:text-4xl font-bold text-[#1C1714]">
-            {lang === 'bn' ? 'বাংলার হাট উৎসবসমূহ' : 'Banglaar Haat Festivities & Food Fests'}
+            {lang === 'bn' ? 'বাংলার হাট উৎসবসমূহ' : 'Banglaar Haat Festivities & Kobi Pronam'}
           </h1>
           <p className="text-sm text-[#5C524A] mt-2 max-w-2xl">
             {lang === 'bn'
-              ? 'দুর্গাপূজা, লক্ষ্মী পূজা, শ্যামা পূজা, সরস্বতী পূজা এবং বাঙালি খাদ্য উৎসবে অংশগ্রহণ ও ভোগ প্রসাদের জন্য অনলাইনে নাম নথিভুক্ত করুন।'
-              : 'Reserve your seat for Pushpanjali, Ashtami & Shyama Bhog Prasad, cultural evenings, and Bengali culinary festivals at IIT Indore.'}
+              ? 'দুর্গাপূজা, লক্ষ্মী পূজা, শ্যামা পূজা, সরস্বতী পূজা এবং ২৫ বৈশাখের কবি প্রণাম ও রসনা যাপনে অংশগ্রহণ ও ভোগ প্রসাদের জন্য অনলাইনে নাম নথিভুক্ত করুন।'
+              : 'Reserve your seat for Pushpanjali, Ashtami & Shyama Bhog Prasad, cultural evenings, and 25th Boishakh Kobi Pronam & Roshona Japon at IIT Indore.'}
           </p>
         </div>
 

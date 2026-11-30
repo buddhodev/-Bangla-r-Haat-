@@ -57,7 +57,7 @@ export const LABELS = {
   categories: {
     all: { bn: 'সব উৎসব', en: 'All Festivals' },
     pujo: { bn: 'পূজা পার্বণ', en: 'Traditional Pujo' },
-    food: { bn: 'খাদ্য উৎসব', en: 'Food Festival' },
+    food: { bn: 'কবি প্রণাম ও রসনা যাপন', en: 'Kobi Pronam & Roshona Japon' },
     cultural: { bn: 'সাংস্কৃতিক আড্ডা', en: 'Cultural Adda' },
   },
   galleryCategories: {
@@ -66,7 +66,7 @@ export const LABELS = {
     fanush_lights: { bn: 'ফানুস ও দীপাবলি', en: 'Fanush & Dipaboli' },
     pratima_jatra: { bn: 'প্রতিমা যাত্রা', en: 'Pratima Jatra' },
     durga_saraswati: { bn: 'দুর্গা ও সরস্বতী পূজা', en: 'Durga & Saraswati' },
-    food_fest: { bn: 'বাংলার রসনা', en: 'Bengali Food Fest' },
+    food_fest: { bn: 'কবি প্রণাম ও রসনা যাপন', en: 'Kobi Pronam & Roshona' },
   },
   foodPrefs: {
     veg_bhog: { bn: 'নিরামিষ ভোগ প্রসাদ', en: 'Vegetarian Bhog Prasad' },

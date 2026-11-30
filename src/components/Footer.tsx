@@ -21,8 +21,8 @@ export function Footer({ lang, onNavigate }: FooterProps) {
           </div>
           <p className="text-sm text-[#4A4038] leading-relaxed max-w-md">
             {lang === 'bn'
-              ? 'ভারতীয় প্রযুক্তিবিদ্যা প্রতিষ্ঠান ইন্দোর (আইআইটি ইন্দোর)-এর বাঙালি সাংস্কৃতিক গোষ্ঠী। শারদীয়া দুর্গোৎসব, লক্ষ্মী পূজা, শ্যামা পূজা, সরস্বতী পূজা ও বাঙালি খাদ্য উৎসবের মাধ্যমে ক্যাম্পাসে এক নিবিড় সাংস্কৃতিক বন্ধন।'
-              : 'The Bengali Cultural Community of Indian Institute of Technology Indore. Fostering campus warmth through Durga Pujo, Lakshmi Pujo, Kali Pujo, Saraswati Pujo, and Bengali culinary gatherings.'}
+              ? 'ভারতীয় প্রযুক্তিবিদ্যা প্রতিষ্ঠান ইন্দোর (আইআইটি ইন্দোর)-এর বাঙালি সাংস্কৃতিক গোষ্ঠী। শারদীয়া দুর্গোৎসব, লক্ষ্মী পূজা, শ্যামা পূজা, সরস্বতী পূজা এবং ২৫ বৈশাখের কবি প্রণাম ও রসনা যাপনের মাধ্যমে ক্যাম্পাসে এক নিবিড় সাংস্কৃতিক বন্ধন।'
+              : 'The Bengali Cultural Community of Indian Institute of Technology Indore. Fostering campus warmth through Durga Pujo, Lakshmi Pujo, Kali Pujo, Saraswati Pujo, and 25th Boishakh Kobi Pronam & Roshona Japon.'}
           </p>
         </div>
 
@@ -60,10 +60,17 @@ export function Footer({ lang, onNavigate }: FooterProps) {
         </div>
       </div>
 
-      <div className="border-t border-[#E4DACB] py-4 px-4 sm:px-6 text-center text-xs text-[#6E6054]">
-        {lang === 'bn'
-          ? '© ১৪৩৩ বঙ্গাব্দ (২০২৬) বাংলার হাট · আইআইটি ইন্দোর বাঙালি সাংস্কৃতিক গোষ্ঠী'
-          : '© 2026 (1433 BS) Banglaar Haat · Bengali Cultural Community of IIT Indore'}
+      <div className="border-t border-[#E4DACB] py-4 px-4 sm:px-6 text-center text-xs text-[#6E6054] space-y-1">
+        <p>
+          {lang === 'bn'
+            ? '© ১৪৩৩ বঙ্গাব্দ (২০২৬) বাংলার হাট · আইআইটি ইন্দোর বাঙালি সাংস্কৃতিক গোষ্ঠী'
+            : '© 2026 (1433 BS) Banglaar Haat · Bengali Cultural Community of IIT Indore'}
+        </p>
+        <p className="text-[#5C524A]">
+          {lang === 'bn'
+            ? 'জালপুট নকশা ও কার্যকরী করা হয়েছে বুদ্ধদেব ঘোষ (গ্রামীনোন্নতি ও প্রাদ্য়ৌগিকী কেন্দ্র)-এর দ্বারা। সর্বস্বত্ত্ব সংরক্ষিতি।'
+            : 'Website designed and developed by Buddhodev Ghosh (Centre for Rural Development and Technology). All rights reserved.'}
+        </p>
       </div>
     </footer>
   );
